@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tugas Akhir Pemrograman Web</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <style>
+
+    body {
+      color: white;
+      background: linear-gradient(rgba(0, 0, 50, 0.5), rgba(0, 0, 50, 0.5)), url('background.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    /* NAVBAR */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.05);
+      padding: 12px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .navigation a {
+      color: #fff;
+      font-weight: 600;
+      margin-left: 25px;
+      text-decoration: none;
+      transition: 0.3s ease;
+    }
+
+    .navigation a:hover {
+      color: #006aff;
+      text-shadow: 0 0 10px #00a2ff;
+    }
+
+    .TANZ {
+      text-align: center;
+      padding: 250px 20px;
+    }
+
+    .TANZ h1 {
+      font-size: 4rem;
+      font-weight: 700;
+    }
+
+    .TANZ p {
+      font-size: 1.5rem;
+      max-width: 650px;
+      margin: auto;
+      margin-top: 15px;
+      opacity: 0.8;
+    }
+    /* HERO 1*/
+    .hero1 {
+      text-align: center;
+      padding: 250px 20px;
+    }
+
+    .hero1 h1 {
+      font-size: 4rem;
+      font-weight: 700;
+    }
+
+    .hero1 p {
+      font-size: 1.5rem;
+      max-width: 650px;
+      margin: auto;
+      margin-top: 15px;
+      opacity: 0.8;
+    }
+
+    .hero1 img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid #0394dc;
+      margin-bottom: 20px;
+    }
+
+    /* HERO 2*/
+    .hero2 {
+      text-align: center;
+      padding: 250px 20px;
+    }
+
+    .hero2 h1 {
+      font-size: 4rem;
+      font-weight: 700;
+    }
+
+    .hero2 p {
+      font-size: 1.5rem;
+      max-width: 650px;
+      margin: auto;
+      margin-top: 15px;
+      opacity: 0.8;
+    }
+
+    .hero2 img {
+      width: 175px;
+      height: 175px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid #0059ff;
+      margin-bottom: 20px;
+    }
+
+    /* PROFILE BOX */
+    .profile-box {
+      max-width: 850px;
+      margin: auto;
+      background: rgba(255,255,255,0.05);
+      border-radius: 20px;
+      padding: 40px;
+      margin-top: 0px;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.3);
+      backdrop-filter: blur(12px);
+    }
+
+    .profile-menu {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 35px;
+      justify-content: center;
+    }
+
+    .menu-card {
+      background: rgba(255,255,255,0.12);
+      padding: 18px;
+      border-radius: 15px;
+      width: 150px;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-7px);
+      background: rgba(255,255,255,0.25);
+    }
+
+    /* PROJECTS */
+    #projects {
+      padding: 80px 0;
+    }
+
+    .project-card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 15px;
+      transition: 0.3s;
+      overflow: hidden;
+      backdrop-filter: blur(6px);
+    }
+
+    .project-card:hover {
+      transform: translateY(-10px);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    /* POPUP */
+    #popupBox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      display: none;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .popup-content {
+      background: white;
+      color: black;
+      padding: 25px;
+      border-radius: 10px;
+      width: 300px;
+      text-align: center;
+      animation: fadeIn 0.4s;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: scale(0.8);}
+      to {opacity: 1; transform: scale(1);}
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <div style="display:flex; align-items:center; gap:10px;">
+  <a href="#home">
+    <img src="LOGO.png" height="45px" style="cursor:pointer;">
+  </a>
+  <a href="#home" class="logo-title" style="text-decoration: none; color: #006aff !important;">TANZ</a>
+</div>
+
+  <nav class="navigation">
+  <nav class="navigation">
+    <a href="#home">HOME</a>
+    <a href="#profile">PROFILE</a>
+    <a href="#projects">DAFTAR TUGAS</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<!--HOME SECTION -->
+<section id="home" class="hero1">
+  <img src="LOGO.png">
+  <h1>
+    <span style="color: #0394dc;">
+    Tugas Akhir 
+    </span>
+  </h1>
+  <p>
+    <span style="color: #0394dc;">
+      mata kuliah Pemrograman Web
+    </span>
+  </p>
+
+</section>
+<!-- HERO SECTION -->
+<section id="profile" class="hero2">
+  <img src="p.jpg" alt="">
+  <h1>Hello, I'm <span style="color: #0394dc;">Sulthan Saizul Ramadhan</span></h1>
+<p>Sebagai Web Designer & IT Developer yang berfokus pada inovasi, saya mengaplikasikan JavaScript, PHP, dan Python untuk merancang dan mengembangkan solusi aplikasi yang tidak hanya modern dan responsif, namun juga teruji kualitasnya dan siap menghadapi tantangan digital.</p>
+</section>
+
+<!-- PROFILE SECTION -->
+<section id="profile">
+  <div class="profile-box text-center">
+    <h2>What I Do</h2>
+    <p>Saya fokus pada desain interaktif, aplikasi custom, dan pengalaman pengguna terbaik.</p>
+
+    <div class="profile-menu">
+      <div class="menu-card" onclick="showPopup('Graphic Design', 'UI/UX, branding, dan visual kreatif.')">
+        <h5>Graphic Design</h5>
+      </div>
+
+      <div class="menu-card" onclick="showPopup('Web Design', 'Website modern dan responsif.')">
+        <h5>Web </h5>
+        <h5>Design</h5>
+      </div>
+
+      <div class="menu-card" onclick="showPopup('Software Developer', 'Aplikasi custom sesuai kebutuhan.')">
+        <h5>Software Developer</h5>
+      </div>
+
+      <div class="menu-card" onclick="showPopup('App Developer', 'Membangun aplikasi mobile Android/iOS.')">
+        <h5>Android Studio</h5>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container text-center">
+    <h2 class="mb-4" style="color:#006aff;">Daftar Tugas pertemuan 1 sampai 10</h2>
+
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-md-4">
+        <a href="tugas2.html">
+        <div class="project-card">
+          <img src="Tugas 2.png">
+          <div class="p-3">
+            <h5>Tugas Pertemuan 2</h5>
+            </a>
+            <p>Website film</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <a href="tugas3.html">
+        <div class="project-card">
+          <img src="Tugas 3.png">
+          <div class="p-3">
+            <h5>Tugas Pertemuan 3</h5>
+            </a>
+            <p>Desain antarmuka aplikasi mobile untuk user experience optimal.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <a href="tugas4.html">
+        <div class="project-card">
+          <img src="tugas4.png">
+          <div class="p-3">
+            <h5>Tugas Pertemuan 4</h5>
+            </a>
+            <p>Insert Video </p>
+          </div>
+        </div>
+        </a>
+      </div>
+
+      <div class="col-md-4">
+        <a href="tugas5.html">
+        <div class="project-card">
+          <img src="tugas5.png">
+          <div class="p-3">
+            <h5>Tugas Pertemuan 5</h5>
+            </a>
+            <p>Website modern dan responsif untuk branding bisnis.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <a href="tugas6.html">
+        <div class="project-card">
+          <img src="tugas6.png">
+          <div class="p-3">
+            <h5>Tugas Pertemuan 6</h5>
+            </a>
+            <p>Website modern dan responsif untuk branding bisnis.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <a href="tugas7.html">
+        <div class="project-card">
+          <img src="image copy.png">
+          <div class="p-3">
+            <h5>Tugas Pertemuan 7</h5>
+            </a>
+            <p>Website modern dan responsif untuk branding bisnis.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <a href="tugas8.html">
+        <div class="project-card">
+          <img src="tugas8.png">
+          <div class="p-3">
+            <h5>Tugas Pertemuan 8</h5>
+            </a>
+            <p>Website modern dan responsif untuk branding bisnis.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <a href="tugas10.html">
+        <div class="project-card">
+          <img src="tugas10.png">
+          <div class="p-3">
+            <h5>Tugas Pertemuan 10</h5>
+            </a>
+            <p>Website modern dan responsif untuk branding bisnis.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- POPUP -->
+<div id="popupBox">
+  <div class="popup-content">
+    <h2 id="popupTitle"></h2>
+    <p id="popupDesc"></p>
+    <button class="btn btn-danger mt-2" onclick="closePopup()">Close</button>
+  </div>
+</div>
+
+<script>
+  function showPopup(title, desc) {
+    document.getElementById('popupTitle').innerText = title;
+    document.getElementById('popupDesc').innerText = desc;
+    document.getElementById('popupBox').style.display = 'flex';
+  }
+  function closePopup() {
+    document.getElementById('popupBox').style.display = 'none';
+  }
+</script>
+
+<!-- CONTACT (SCRIPT SPREADSHEET TIDAK DIUBAH) -->
+<section id="contact" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-3" style="color:#006aff;">Contact Us</h2>
+    <p class="mb-4">Send a message and we'll reply soon!</p>
+
+    <div class="row justify-content-center">
+      <div class="col-md-4">
+        <form id="contactForm" class="p-4 bg-white text-dark rounded shadow text-start">
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input id="name" type="text" class="form-control" placeholder="Your name" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email address</label>
+            <input id="email" type="email" class="form-control" placeholder="your@example.com" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea id="message" class="form-control" rows="4" placeholder="Write your message..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-warning w-100 py-2">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCRIPT GOOGLE SHEET (TIDAK DIUBAH) -->
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  const data = {
+    name: document.getElementById("name").value,
+    email: document.getElementById("email").value,
+    message: document.getElementById("message").value
+  };
+
+  fetch("https://script.google.com/macros/s/AKfycbyqM-uEl7G8y_SEWYUVsmBM7e0WADGWMbjbmjglmDMxMLWzkoNHMUgtvr9W9MP_uv4M/exec", {
+    method: "POST",
+    body: JSON.stringify(data)
+  })
+  .then(res => res.json())
+  .then(response => {
+    alert("Pesan berhasil dikirim!");
+    document.getElementById("contactForm").reset();
+  })
+  .catch(error => {
+    alert("Terjadi kesalahan. Coba lagi.");
+    console.error(error);
+  });
+
+});
+</script>
+
+</body>
+</html>
